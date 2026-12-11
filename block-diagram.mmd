@@ -1,0 +1,10 @@
+flowchart TD
+    A[Sunlight] --> B[Four LDR Sensors]
+    B --> C[Arduino Uno]
+    C --> D[Horizontal Servo]
+    C --> E[Vertical Servo]
+    D --> F[Solar Panel Mount]
+    E --> F
+    F --> G[Panel faces brighter direction]
+    H[Regulated 5V Servo Supply] --> D
+    H --> E
